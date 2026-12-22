@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+chroma_db/
+outputs/*.md
+outputs/*.txt
+evaluation/eval_results.json
+.pytest_cache/
+.DS_Store
+.venv-1/
+.vscode/

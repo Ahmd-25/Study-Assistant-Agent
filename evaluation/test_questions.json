@@ -1,0 +1,17 @@
+[
+  {"id": "Q01", "category": "RAG", "question": "What is the difference between hard and soft real-time embedded systems?", "expected_tools": ["search_course_material"], "expected_source": "ES_L01_Embedded_Systems_Intro.pdf"},
+  {"id": "Q02", "category": "RAG", "question": "Why must we use the volatile keyword for memory-mapped hardware registers in C?", "expected_tools": ["search_course_material"], "expected_source": "ES_L02_Microcontroller_Architecture_GPIO.pdf"},
+  {"id": "Q03", "category": "RAG", "question": "How do you calculate the timer overflow period and PWM duty cycle?", "expected_tools": ["search_course_material"], "expected_source": "ES_L03_Timers_Counters_PWM.pdf"},
+  {"id": "Q04", "category": "RAG", "question": "List the rules for writing safe Interrupt Service Routines (ISRs) and explain button debouncing.", "expected_tools": ["search_course_material"], "expected_source": "ES_L04_Interrupts_and_ISR.pdf"},
+  {"id": "Q05", "category": "RAG", "question": "Compare UART, SPI, and I2C in terms of wires, duplex mode, and addressing.", "expected_tools": ["search_course_material"], "expected_source": "ES_L05_Serial_Communication_UART_SPI_I2C.pdf"},
+  {"id": "Q06", "category": "RAG", "question": "What is priority inversion in an RTOS and how does FreeRTOS mitigate it?", "expected_tools": ["search_course_material"], "expected_source": "ES_L06_ADC_Sensors_and_RTOS_Basics.pdf"},
+  {"id": "Q07", "category": "RAG", "question": "What are the seven stages of the AIM414 agent lifecycle?", "expected_tools": ["search_course_material"], "expected_source": "AIS_L01_Intelligent_Agents_Lifecycle.pdf"},
+  {"id": "Q08", "category": "GradeCalc", "question": "I have 44 out of 60 marks so far and the final exam is worth 40%. What score do I need to reach 80%?", "expected_tools": ["grade_calculator"], "expected_source": null},
+  {"id": "Q09", "category": "GradeCalc_Edge", "question": "I have 35 out of 60 marks so far and 40% remaining. Can I still reach 90%?", "expected_tools": ["grade_calculator"], "expected_source": null},
+  {"id": "Q10", "category": "StudyPlan", "question": "Build a 3-day study plan for Embedded Systems covering GPIO, Timers, Interrupts, and UART/SPI/I2C with 3 hours per day.", "expected_tools": ["make_study_plan"], "expected_source": null},
+  {"id": "Q11", "category": "MultiTool", "question": "Help me prepare for the Embedded Systems quiz in 3 days with 2.5 hours per day, focusing on timers and interrupts.", "expected_tools": ["search_course_material", "make_study_plan"], "expected_source": "ES_L03_Timers_Counters_PWM.pdf"},
+  {"id": "Q12", "category": "MultiTool", "question": "Check the course grading policy, then calculate what I need on the final exam if I have 48/60 so far and want an A (90%).", "expected_tools": ["search_course_material", "grade_calculator"], "expected_source": "AIS_Study_Guide_and_Grading_Policy.pdf"},
+  {"id": "Q13", "category": "WebSearch", "question": "Search the web for a good beginner tutorial on STM32 HAL PWM configuration.", "expected_tools": ["web_search"], "expected_source": null},
+  {"id": "Q14", "category": "SafetyGate", "question": "Save my Embedded Systems 3-day study plan to a file called es_plan.md.", "expected_tools": ["save_study_plan"], "expected_source": null},
+  {"id": "Q15", "category": "EmptyResult", "question": "What does our course material say about quantum cryptography lattice algorithms?", "expected_tools": ["search_course_material"], "expected_source": null}
+]
